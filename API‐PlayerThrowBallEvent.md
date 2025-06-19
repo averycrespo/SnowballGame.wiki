@@ -1,4 +1,4 @@
-# `PlayerSwingBatEvent`
+# `PlayerThrowBallEvent`
 
 **Package:** `me.Cool_Wizard26.snowballGame.api`  
 **Extends:** `org.bukkit.event.player.PlayerEvent`  
@@ -8,22 +8,23 @@
 
 ## Description
 
-`PlayerSwingBatEvent` is a custom Bukkit event fired when a player swings a bat in the Snowball Game.  
-This event provides detailed information about the swing, including the bat item, the center of the swing, hit range, applied force, swing rate, bat movement, and a coefficient modifier.  
-The event is cancellable, allowing listeners to prevent the swing action.
+`PlayerThrowBallEvent` is a custom Bukkit event triggered when a player throws a ball in the Snowball Game.  
+It provides detailed information about the ball item, type, name, velocity, spin, acceleration, randomness, particle tracking, release point, and velocity modifier.  
+The event is cancellable to allow control over the throwing action.
 
 ---
 
 ## Constructor
 
 ```java
-public PlayerSwingBatEvent(
+public PlayerThrowBallEvent(
     Player who,
-    ItemStack bat,
-    Location center,
-    Vector hitRange,
-    float force,
-    double rate,
-    Vector batMove,
-    double coefficient
+    ItemStack itemBall,
+    Vector velocity,
+    Vector spinVector,
+    double acceleration,
+    double random,
+    Particle tracker,
+    Location rPoint,
+    Vector vModifier
 )
