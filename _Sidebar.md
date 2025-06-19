@@ -1,10 +1,10 @@
 # Wiki Navigation
 
 ## Home
-- [Home](Home)
-- [Codebase Changes](Codebase Changes)
-- [Crafting Recipes](Crafting Recipes)
-- [Items](Items)
+- [Home](https://github.com/averycrespo/SnowballGame/wiki/Home/_edit)
+- [Migration Changes](https://github.com/averycrespo/SnowballGame/wiki/Codebase-Changes)
+- [Crafting Recipes Photos](https://github.com/averycrespo/SnowballGame/wiki/Crafting-Recipes---Umpire-Look)
+- [Items](https://github.com/averycrespo/SnowballGame/wiki/Items)
 
 ## API Reference
 <details>
